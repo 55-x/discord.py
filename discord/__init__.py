@@ -4,15 +4,15 @@ Discord API Wrapper
 
 A basic wrapper for the Discord API.
 
-:copyright: (c) 2015-present Rapptz
+:copyright: (c) 2025-present 440c
 :license: MIT, see LICENSE for more details.
 
 """
 
 __title__ = 'discord'
-__author__ = 'Rapptz'
+__author__ = '440c'
 __license__ = 'MIT'
-__copyright__ = 'Copyright 2015-present Rapptz'
+__copyright__ = 'Copyright 2025-present 440c'
 __version__ = '2.5.0a'
 
 __path__ = __import__('pkgutil').extend_path(__path__, __name__)

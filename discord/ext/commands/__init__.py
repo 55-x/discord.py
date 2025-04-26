@@ -4,7 +4,7 @@ discord.ext.commands
 
 An extension module to facilitate creation of bot commands.
 
-:copyright: (c) 2015-present Rapptz
+:copyright: (c) 2025-present 440c
 :license: MIT, see LICENSE for more details.
 """
 
